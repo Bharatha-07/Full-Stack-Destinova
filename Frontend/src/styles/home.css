@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+.home {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #080d1a 0%, #0c1220 100%);
+  padding: 48px;
+}
+
+
+/* home.css */
+/* .home {
+  background: radial-gradient(ellipse at center, #0d1f3c 0%, #000510 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} */
+
+/* ── FORM ── */
+.home-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 56px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.home-form input[type="text"] {
+  font-family: 'DM Sans', sans-serif;
+  flex: 1;
+  min-width: 160px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: #e2e8f0;
+  font-size: 14px;
+  padding: 11px 16px;
+  outline: none;
+  transition: all 0.25s;
+}
+
+.home-form input[type="text"]::placeholder {
+  color: rgba(203, 213, 245, 0.3);
+}
+
+.home-form input[type="text"]:focus {
+  border-color: rgba(212, 175, 55, 0.5);
+  background: rgba(212, 175, 55, 0.05);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.08);
+}
+
+.home-form input[type="file"] {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: rgba(203, 213, 245, 0.5);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px dashed rgba(212, 175, 55, 0.3);
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.home-form input[type="file"]:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  background: rgba(212, 175, 55, 0.05);
+}
+
+.home-form button {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #0a0e1a;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.25);
+  white-space: nowrap;
+}
+
+.home-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.4);
+}
+
+.home-form button:active {
+  transform: translateY(0);
+}
+
+/* ── GRID ── */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 28px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .home {
+    padding: 24px;
+  }
+
+  .home-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-form input[type="text"],
+  .home-form input[type="file"],
+  .home-form button {
+    width: 100%;
+  }
+
+  .destinations-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+}
